@@ -15,12 +15,30 @@ Analizar investigaciones científicas relacionadas con la aplicación de Machine
 ## Palabras clave
 
 - Machine Learning
-- Financial Fraud Detection
+- Financial Fraud
 - Anomaly Detection
+
 
 ## Metodología
 
-Se realizó una búsqueda bibliográfica en Scopus. Los resultados fueron procesados en Google Colab para identificar los artículos con mayor cantidad de citas y los autores con mayor índice h.
+Se realizó una búsqueda bibliográfica en Scopus utilizando tres palabras clave principales y términos relacionados para ampliar los resultados.
+
+### Consulta utilizada en Scopus
+
+```sql
+TITLE-ABS-KEY (
+    ("machine learning" OR "deep learning")
+    AND
+    ("financial fraud" OR "credit card fraud" OR "payment fraud" OR "banking fraud")
+    AND
+    ("anomaly detection" OR "fraud detection")
+)
+```
+
+Los resultados fueron exportados en formato CSV y procesados en Google Colab para identificar los tres artículos más citados y comparar los indicadores científicos de sus 13 autores.
+
+Para seleccionar a los tres investigadores se utilizó el índice h como criterio principal.
+
 
 ## Artículos seleccionados
 
